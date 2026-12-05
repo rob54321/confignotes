@@ -1,0 +1,22 @@
+examples of address ranges for sed
+
+sed -e '/a/,/e/d' config.txt
+deletes every line from to e
+
+sed -e '1,3d' file
+deletes lines 1 ,2 and 3
+
+sed -e '$a\last line' file
+appends "last line to end of file
+
+sed -e '3,/one/d' file
+deletes from line 3 to the line containing "one"
+
+sed -e '1~4d' file
+deletes line 1 and every fourth line thereafter
+
+sed -e '1,3 ! d' file
+deletes every line except 1, 2 and 3
+
+sed -e '/one/,+4 d' file
+deletes line with "one" and four lines after it.
