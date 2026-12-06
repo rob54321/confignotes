@@ -6,6 +6,17 @@ deletes every line from to e
 sed -e '1,3d' file
 deletes lines 1 ,2 and 3
 
+sed -e 'a\append to every line' file
+appends to every line in the file
+
+sed -e 'i\insert line above every line' file
+inserts the line above every line in the file.
+
+sed -e '3i\iInsert only before line 3' file
+inserts a line only above line 3.
+
+sed -e '3,5\iInsert this line before lines 3,4,5' file
+
 sed -e '$a\last line' file
 appends "last line to end of file
 
@@ -20,3 +31,6 @@ deletes every line except 1, 2 and 3
 
 sed -e '/one/,+4 d' file
 deletes line with "one" and four lines after it.
+
+sed -e 's/old string/replacement string/' file
+substitute "old string" with "replacement string in every line where "old string occurs"
